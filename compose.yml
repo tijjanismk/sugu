@@ -2,7 +2,7 @@
 # Django tourne avec `uv run python manage.py runserver`.
 services:
   db:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_DB: sugu
       POSTGRES_USER: sugu
